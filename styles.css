@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.gameBlock {
+  width: 80px;
+  height: 80px;
+  border-color: black;
+  border: 2px solid;
+  box-shadow: 0 0 0 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  cursor: pointer;
+}
+.gameGrid {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  width: 225px;
+  margin: auto;
+  padding: 20px;
+}
+
+.gameContainer {
+  text-align: center;
+  font-family: cursive;
+}
+body {
+  max-width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
